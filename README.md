@@ -46,11 +46,3 @@ Here are some ways to see my work.
 
 
 
-## Currently learning 
-<div>
-  
-- AWS Cloud 
-  
-- C++
- 
-</div>
